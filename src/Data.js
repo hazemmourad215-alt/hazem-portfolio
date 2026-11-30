@@ -7,9 +7,9 @@ export const personalInfo = {
   cvLink: "",
   email: "hazemmourad215@gmail.com",
   phone: "+20 108 009 1620", 
-  whatsapp: "https://wa.me", 
-  github: "https://github.com",
-  linkedin: "https://linkedin.com",
+  whatsapp: "https://wa.me/201080091620?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%AD%D8%A7%D8%B2%D9%85%D8%8C%20%D8%B4%D9%88%D9%81%D8%AA%20%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%D9%8A%D9%88%20%D8%A8%D8%AA%D8%A7%D8%B9%D9%83%20%D9%88%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%B9%D9%85%D9%84%20%D9%85%D9%88%D9%82%D8%B9.",
+  github: "https://github.com/hazemmourad215-alt",
+  linkedin: "https://www.linkedin.com/in/hazem-gamal-370aa9447/",
   location: "Egypt • Available Worldwide",
   available: true
 };
@@ -46,6 +46,19 @@ export const projects = [
     featured: true,
     accent: "from-purple-500/25 via-fuchsia-600/20 to-indigo-600/25"
   },
+    {
+    title: "Anas Sayed Portfolio",
+    subtitle: "YouTube Thumbnail Designer Portfolio & Admin CMS",
+    description: "An ultra-premium portfolio for a YouTube thumbnail designer featuring an interactive YouTube feed simulator, a Before/After CTR slider, and a cloud-connected admin dashboard.",
+    tags: ["React", "Tailwind CSS", "Supabase", "Vercel"],
+    liveLink: "https://anas-port.vercel.app/",
+    githubLink: "https://github.com/hazemmourad215-alt/anas-portfolio",
+    featured: true,
+    accent: "from-rose-500/25 via-red-600/20 to-amber-500/25"
+  },
+
+
+
   {
     title: "Nex Store",
     subtitle: "Full-Featured Modern E-Commerce Platform",
