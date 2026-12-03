@@ -68,5 +68,16 @@ export const projects = [
     githubLink: "https://github.com/hazemmourad215-alt/nex_host_project",
     featured: true,
     accent: "from-cyan-500/25 via-blue-600/20 to-indigo-600/25"
+  },
+    {
+    title: "3li Boltx Hub",
+    subtitle: "Interactive Gaming & Esports Fan Platform",
+    description: "A high-energy, dark cyber-gaming hub dedicated to Egyptian creator 3li Boltx. Built with React Bits inspired micro-interactions, 3D tilted cards, custom cursor trails, interactive sticker soundboard, and VIP fan card generator.",
+    tags: ["React", "Tailwind CSS", "Framer Motion", "React Bits"],
+    liveLink: "https://ali-boltx.vercel.app/",
+    githubLink: "https://github.com/hazemmourad215-alt/boltx",
+    featured: true,
+    accent: "from-purple-500/25 via-violet-600/20 to-fuchsia-600/25"
   }
+
 ];
